@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="OnePlus 15 Magisk module. Install from Releases. Support on Boosty." />
   <title>OnePlus 15 Module</title>
   <style>
     :root {
@@ -28,7 +29,7 @@
     }
     .card {
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
@@ -46,8 +47,22 @@
       padding: .2rem .65rem;
       margin-bottom: 1rem;
     }
-    h1 { margin: 0 0 .5rem; font-size: 1.55rem; font-weight: 700; }
-    p { margin: 0 0 1rem; color: var(--muted); line-height: 1.55; font-size: .95rem; }
+    h1 { margin: 0 0 .75rem; font-size: 1.55rem; font-weight: 700; }
+    .lang { margin-bottom: 1.1rem; }
+    .lang h2 {
+      margin: 0 0 .35rem;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .lang p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: .95rem;
+    }
     .actions { display: flex; flex-direction: column; gap: .65rem; margin: 1.4rem 0 1rem; }
     a.btn {
       display: block; text-align: center; text-decoration: none;
@@ -72,12 +87,25 @@
   <main class="card">
     <span class="badge">Private · Magisk</span>
     <h1>OnePlus 15 Module</h1>
-    <p>Компактный модуль для Magisk. Скачайте релиз, установите и перезагрузите.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="https://boosty.to/chuikoff" target="_blank" rel="noopener">Поддержать на Boosty</a>
-      <a class="btn btn-secondary" href="https://github.com/chuikoff/oneplus15-module/releases">Скачать релиз</a>
+
+    <div class="lang">
+      <h2>English</h2>
+      <p>A compact Magisk module for OnePlus 15. Download the release, install it, and reboot.</p>
     </div>
-    <p class="note">Использование на свой риск. После OTA модуль может потребовать обновления.</p>
+
+    <div class="lang">
+      <h2>Русский</h2>
+      <p>Компактный модуль для Magisk. Скачайте релиз, установите и перезагрузите.</p>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://boosty.to/chuikoff" target="_blank" rel="noopener">Support on Boosty / Поддержать</a>
+      <a class="btn btn-secondary" href="https://github.com/chuikoff/oneplus15-module/releases">Download release / Скачать</a>
+    </div>
+    <p class="note">
+      <strong>EN:</strong> Use at your own risk. After an OTA the module may need an update.<br /><br />
+      <strong>RU:</strong> Использование на свой риск. После OTA модуль может потребовать обновления.
+    </p>
   </main>
 </body>
 </html>
